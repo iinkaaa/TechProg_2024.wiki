@@ -9,6 +9,7 @@
 Ашурова Инобатхон
 ## Документация
 ### Use-Case
+![1](https://i.imgur.com/ruDAG5m.png)
 [Ссылка на Use-Case](https://i.imgur.com/ruDAG5m.png)
 ### Диаграмма классов 
 [Ссылка на диаграмму](https://i.imgur.com/eIQGiaN.png)
