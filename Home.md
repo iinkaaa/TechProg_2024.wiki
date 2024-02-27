@@ -11,7 +11,7 @@
 ### Use-Case
 ![use-case](blob:https://web.telegram.org/b9d26613-5dac-452a-8d17-4e35b0876804)
 ### Диаграмма классов 
-![диаграмма классов](blob:https://web.telegram.org/b9d26613-5dac-452a-8d17-4e35b0876804)
+![диаграмма классов](blob:https://i.imgur.com/eIQGiaN.png)
 ### Диаграмма процентов использования
 ## Ход работы
 Работа с сервером  
