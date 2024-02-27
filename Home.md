@@ -9,9 +9,9 @@
 Ашурова Инобатхон
 ## Документация
 ### Use-Case
-![use-case](blob:https://web.telegram.org/b9d26613-5dac-452a-8d17-4e35b0876804)
+[Ссылка на Use-Case](https://i.imgur.com/ruDAG5m.png)
 ### Диаграмма классов 
-![диаграмма классов](blob:https://i.imgur.com/eIQGiaN.png)
+[Ссылка на диаграмму](https://i.imgur.com/eIQGiaN.png)
 ### Диаграмма процентов использования
 ## Ход работы
 Работа с сервером  
